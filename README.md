@@ -5,7 +5,7 @@ Welcome to my custom Hyprland configuration.
 
 Before using this configuration ensure you are using Arch.
 
-Though, i might adapt it  to other distros '(Highly unlikely though)'.
+Though, i might adapt it  to other distros (Highly unlikely though).
         
 Getting Started.
 
